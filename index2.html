@@ -120,7 +120,7 @@
                 
                 try {
                     // 篩選出狀態為「借用」的器材
-                    const response = await fetch(`${baserowApiUrl}?user_field_names=true&filter__status__equal=借用`, {
+                    const response = await fetch(`${baserowApiUrl}?user_field_names=true&filter__status__equal=借出`, {
                         method: 'GET',
                         headers: {
                             'Authorization': `Token ${baserowApiKey}`,
